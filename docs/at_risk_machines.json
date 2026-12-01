@@ -1,207 +1,205 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "at_risk_count": 18,
   "machines": [
     {
-      "machine_id": "M003",
-      "failure_risk_level": "High Risk",
-      "health_score": 14.3,
-      "days_to_failure": 12,
-      "predicted_failure_date": "2026-12-12",
-      "trend": "Stable",
-      "temperature": 85.47,
-      "vibration": 0.7704,
-      "pressure": 33.57
-    },
-    {
       "machine_id": "M011",
       "failure_risk_level": "High Risk",
-      "health_score": 18.9,
-      "days_to_failure": 17,
+      "health_score": 17.1,
+      "days_to_failure": 16,
       "predicted_failure_date": "2026-12-17",
       "trend": "Stable",
-      "temperature": 70.88,
-      "vibration": 0.5801,
-      "pressure": 33.07
+      "temperature": 71.21,
+      "vibration": 0.5897,
+      "pressure": 33.32
     },
     {
-      "machine_id": "M026",
+      "machine_id": "M003",
       "failure_risk_level": "High Risk",
-      "health_score": 22.9,
-      "days_to_failure": 21,
-      "predicted_failure_date": "2026-12-21",
+      "health_score": 20.1,
+      "days_to_failure": 17,
+      "predicted_failure_date": "2026-12-18",
       "trend": "Stable",
-      "temperature": 69.46,
-      "vibration": 0.5154,
-      "pressure": 28.52
+      "temperature": 85.84,
+      "vibration": 0.7793,
+      "pressure": 33.75
+    },
+    {
+      "machine_id": "M013",
+      "failure_risk_level": "High Risk",
+      "health_score": 20.6,
+      "days_to_failure": 22,
+      "predicted_failure_date": "2026-12-23",
+      "trend": "Stable",
+      "temperature": 71.84,
+      "vibration": 0.5234,
+      "pressure": 30.78
     },
     {
       "machine_id": "M002",
       "failure_risk_level": "High Risk",
       "health_score": 28.7,
       "days_to_failure": 27,
-      "predicted_failure_date": "2026-12-27",
+      "predicted_failure_date": "2026-12-28",
       "trend": "Stable",
-      "temperature": 75.71,
-      "vibration": 0.7504,
-      "pressure": 33.07
+      "temperature": 75.84,
+      "vibration": 0.7593,
+      "pressure": 33.29
     },
     {
-      "machine_id": "M013",
+      "machine_id": "M016",
       "failure_risk_level": "High Risk",
-      "health_score": 24.9,
-      "days_to_failure": 27,
-      "predicted_failure_date": "2026-12-27",
+      "health_score": 19.0,
+      "days_to_failure": 29,
+      "predicted_failure_date": "2026-12-30",
       "trend": "Stable",
-      "temperature": 71.4,
-      "vibration": 0.5208,
-      "pressure": 30.58
+      "temperature": 69.06,
+      "vibration": 0.5275,
+      "pressure": 34.0
     },
     {
-      "machine_id": "M030",
+      "machine_id": "M010",
       "failure_risk_level": "High Risk",
-      "health_score": 28.4,
-      "days_to_failure": 32,
-      "predicted_failure_date": "2027-01-01",
+      "health_score": 19.5,
+      "days_to_failure": 35,
+      "predicted_failure_date": "2027-01-05",
       "trend": "Stable",
-      "temperature": 72.09,
-      "vibration": 0.6052,
-      "pressure": 33.31
-    },
-    {
-      "machine_id": "M028",
-      "failure_risk_level": "High Risk",
-      "health_score": 26.9,
-      "days_to_failure": 33,
-      "predicted_failure_date": "2027-01-02",
-      "trend": "Stable",
-      "temperature": 76.16,
-      "vibration": 0.5596,
-      "pressure": 33.33
+      "temperature": 68.3,
+      "vibration": 0.4262,
+      "pressure": 26.38
     },
     {
       "machine_id": "M018",
       "failure_risk_level": "High Risk",
       "health_score": 29.9,
       "days_to_failure": 36,
-      "predicted_failure_date": "2027-01-05",
+      "predicted_failure_date": "2027-01-06",
       "trend": "Stable",
-      "temperature": 87.95,
-      "vibration": 0.8962,
-      "pressure": 38.59
-    },
-    {
-      "machine_id": "M016",
-      "failure_risk_level": "High Risk",
-      "health_score": 25.1,
-      "days_to_failure": 38,
-      "predicted_failure_date": "2027-01-07",
-      "trend": "Stable",
-      "temperature": 68.92,
-      "vibration": 0.5229,
-      "pressure": 33.87
+      "temperature": 88.19,
+      "vibration": 0.9021,
+      "pressure": 38.78
     },
     {
       "machine_id": "M001",
       "failure_risk_level": "High Risk",
       "health_score": 23.8,
       "days_to_failure": 38,
-      "predicted_failure_date": "2027-01-07",
+      "predicted_failure_date": "2027-01-08",
       "trend": "Stable",
-      "temperature": 75.53,
-      "vibration": 0.5381,
-      "pressure": 30.47
+      "temperature": 75.62,
+      "vibration": 0.5417,
+      "pressure": 30.62
     },
     {
-      "machine_id": "M010",
+      "machine_id": "M028",
       "failure_risk_level": "High Risk",
-      "health_score": 22.2,
-      "days_to_failure": 40,
-      "predicted_failure_date": "2027-01-09",
+      "health_score": 30.4,
+      "days_to_failure": 38,
+      "predicted_failure_date": "2027-01-08",
       "trend": "Stable",
-      "temperature": 68.09,
-      "vibration": 0.4209,
-      "pressure": 26.34
+      "temperature": 76.56,
+      "vibration": 0.565,
+      "pressure": 33.47
+    },
+    {
+      "machine_id": "M030",
+      "failure_risk_level": "High Risk",
+      "health_score": 34.4,
+      "days_to_failure": 38,
+      "predicted_failure_date": "2027-01-08",
+      "trend": "Stable",
+      "temperature": 72.51,
+      "vibration": 0.6101,
+      "pressure": 33.51
     },
     {
       "machine_id": "M029",
       "failure_risk_level": "High Risk",
-      "health_score": 30.1,
+      "health_score": 30.4,
       "days_to_failure": 45,
-      "predicted_failure_date": "2027-01-14",
+      "predicted_failure_date": "2027-01-15",
       "trend": "Stable",
-      "temperature": 69.11,
-      "vibration": 0.5653,
-      "pressure": 29.95
+      "temperature": 69.35,
+      "vibration": 0.5672,
+      "pressure": 30.08
     },
     {
       "machine_id": "M007",
       "failure_risk_level": "High Risk",
-      "health_score": 31.2,
-      "days_to_failure": 53,
-      "predicted_failure_date": "2027-01-22",
+      "health_score": 26.9,
+      "days_to_failure": 46,
+      "predicted_failure_date": "2027-01-16",
       "trend": "Stable",
-      "temperature": 77.31,
-      "vibration": 0.4944,
-      "pressure": 29.59
-    },
-    {
-      "machine_id": "M024",
-      "failure_risk_level": "Medium Risk",
-      "health_score": 45.2,
-      "days_to_failure": 72,
-      "predicted_failure_date": "2027-02-10",
-      "trend": "Deteriorating",
-      "temperature": 70.9,
-      "vibration": 0.6825,
-      "pressure": 32.49
+      "temperature": 77.39,
+      "vibration": 0.5,
+      "pressure": 29.71
     },
     {
       "machine_id": "M008",
       "failure_risk_level": "High Risk",
-      "health_score": 37.2,
-      "days_to_failure": 76,
-      "predicted_failure_date": "2027-02-14",
+      "health_score": 29.5,
+      "days_to_failure": 61,
+      "predicted_failure_date": "2027-01-31",
       "trend": "Stable",
-      "temperature": 74.32,
-      "vibration": 0.4111,
-      "pressure": 33.73
+      "temperature": 74.48,
+      "vibration": 0.4148,
+      "pressure": 33.83
+    },
+    {
+      "machine_id": "M021",
+      "failure_risk_level": "Medium Risk",
+      "health_score": 53.2,
+      "days_to_failure": 63,
+      "predicted_failure_date": "2027-02-02",
+      "trend": "Deteriorating",
+      "temperature": 82.43,
+      "vibration": 0.5909,
+      "pressure": 32.08
     },
     {
       "machine_id": "M004",
       "failure_risk_level": "High Risk",
       "health_score": 27.7,
       "days_to_failure": 89,
-      "predicted_failure_date": "2027-02-27",
+      "predicted_failure_date": "2027-02-28",
       "trend": "Stable",
-      "temperature": 81.21,
-      "vibration": 0.519,
-      "pressure": 28.81
+      "temperature": 81.25,
+      "vibration": 0.5207,
+      "pressure": 28.84
     },
     {
       "machine_id": "M019",
       "failure_risk_level": "High Risk",
       "health_score": 31.3,
       "days_to_failure": 98,
-      "predicted_failure_date": "2027-03-08",
+      "predicted_failure_date": "2027-03-09",
       "trend": "Stable",
-      "temperature": 78.88,
-      "vibration": 0.7971,
-      "pressure": 37.56
+      "temperature": 78.95,
+      "vibration": 0.7987,
+      "pressure": 37.58
     },
     {
       "machine_id": "M020",
       "failure_risk_level": "High Risk",
       "health_score": 31.5,
       "days_to_failure": 128,
-      "predicted_failure_date": "2027-04-07",
+      "predicted_failure_date": "2027-04-08",
       "trend": "Stable",
-      "temperature": 70.89,
-      "vibration": 0.551,
-      "pressure": 28.11
+      "temperature": 70.96,
+      "vibration": 0.5517,
+      "pressure": 28.16
+    },
+    {
+      "machine_id": "M009",
+      "failure_risk_level": "Medium Risk",
+      "health_score": 69.1,
+      "days_to_failure": 131,
+      "predicted_failure_date": "2027-04-11",
+      "trend": "Deteriorating",
+      "temperature": 68.16,
+      "vibration": 0.4406,
+      "pressure": 31.76
     }
   ],
-  "maintained": [
-    "M014"
-  ]
+  "maintained": []
 }
